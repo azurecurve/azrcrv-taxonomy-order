@@ -4,7 +4,7 @@
  * Plugin Name:		Taxonomy Order
  * Description:		Set display order of the taxonomies (categories, tags, and any
  * 					custom taxonomy) of any public post type.
- * Version:			2.0.0
+ * Version:			2.0.1
  * Requires CP:		1.0
  * Requires PHP:	8.2
  * Author:			azurecurve

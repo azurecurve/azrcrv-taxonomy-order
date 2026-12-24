@@ -24,6 +24,10 @@ This plugin is developed for ClassicPress, but will likely work on WordPress.
 
 ## Changelog
 
+### [Version 2.0.1](https://github.com/azurecurve/azrcrv-taxonomy-order/releases/tag/v2.0.1)
+
+* Update UpdateClient.class.php to 2.6.0.
+
 ### [Version 2.0.0](https://github.com/azurecurve/azrcrv-taxonomy-order/releases/tag/v2.0.0)
 
 * Rewrite plugin on azurecurve's current plugin architecture (namespaced, modular includes, admin-post based settings, tabbed admin UI).
